@@ -309,4 +309,7 @@ MIT.
 
 ---
 
+Individual Contributor/s
+@hassanameerahmad – Contributed to the development of this project.
+
 **Built for FortyGuard Hackathon '26 — Building the World's Temperature AI.**
